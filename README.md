@@ -208,4 +208,4 @@ Point your reverse proxy to port `5173` (or whichever host port you chose). No a
 
 ## 📄 License
 
-© 2024 Transtak Pte Ltd. All rights reserved.
+© 2026 Transtak Pte Ltd. All rights reserved.
