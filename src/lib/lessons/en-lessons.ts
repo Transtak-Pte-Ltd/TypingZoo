@@ -1,0 +1,236 @@
+import type { LessonDefinition } from '@/types';
+
+export const EN_LESSONS: LessonDefinition[] = [
+  // ── Home Row ────────────────────────────────────────────────────────────
+  {
+    id: 'en-home-1',
+    layoutId: 'en',
+    title: 'Home Row – Left Hand',
+    description: 'Place your fingers on A, S, D, F. Type each letter!',
+    category: 'home-row',
+    order: 1,
+    focusKeys: ['KeyA', 'KeyS', 'KeyD', 'KeyF'],
+    fingerHint: 'Left pinky → A  |  Left ring → S  |  Left middle → D  |  Left index → F',
+    steps: [
+      { chars: 'a a a s s s d d d f f f', hint: 'Type each letter' },
+      { chars: 'asdf asdf asdf' },
+      { chars: 'dad sad fad ads' },
+      { chars: 'a s d f a s d f' },
+    ],
+  },
+  {
+    id: 'en-home-2',
+    layoutId: 'en',
+    title: 'Home Row – Right Hand',
+    description: 'Place your fingers on J, K, L. Type each letter!',
+    category: 'home-row',
+    order: 2,
+    focusKeys: ['KeyJ', 'KeyK', 'KeyL', 'Semicolon'],
+    fingerHint: 'Right index → J  |  Right middle → K  |  Right ring → L',
+    steps: [
+      { chars: 'j j j k k k l l l' },
+      { chars: 'jkl jkl jkl' },
+      { chars: 'jab kal lad' },
+      { chars: 'j k l j k l' },
+    ],
+  },
+  {
+    id: 'en-home-3',
+    layoutId: 'en',
+    title: 'Home Row – Both Hands',
+    description: 'Use both hands on the home row!',
+    category: 'home-row',
+    order: 3,
+    focusKeys: ['KeyA', 'KeyS', 'KeyD', 'KeyF', 'KeyJ', 'KeyK', 'KeyL'],
+    steps: [
+      { chars: 'flask salad fall' },
+      { chars: 'glad asks jalf' },
+      { chars: 'add all ask jak' },
+      { chars: 'a sad lad falls' },
+    ],
+  },
+  // ── G and H ─────────────────────────────────────────────────────────────
+  {
+    id: 'en-home-4',
+    layoutId: 'en',
+    title: 'Home Row – G and H',
+    description: 'Stretch your index fingers to reach G and H.',
+    category: 'home-row',
+    order: 4,
+    focusKeys: ['KeyG', 'KeyH'],
+    fingerHint: 'Left index → G  |  Right index → H',
+    steps: [
+      { chars: 'g g g h h h' },
+      { chars: 'ghf fjh gah has' },
+      { chars: 'glad half hash' },
+      { chars: 'a half glass falls' },
+    ],
+  },
+
+  // ── Top Row ─────────────────────────────────────────────────────────────
+  {
+    id: 'en-top-1',
+    layoutId: 'en',
+    title: 'Top Row – Left (Q W E R T)',
+    description: 'Reach up from the home row!',
+    category: 'top-row',
+    order: 1,
+    focusKeys: ['KeyQ', 'KeyW', 'KeyE', 'KeyR', 'KeyT'],
+    steps: [
+      { chars: 'q w e r t' },
+      { chars: 'tree were read' },
+      { chars: 'quiet water' },
+      { chars: 'write great' },
+    ],
+  },
+  {
+    id: 'en-top-2',
+    layoutId: 'en',
+    title: 'Top Row – Right (Y U I O P)',
+    description: 'Right hand on the top row!',
+    category: 'top-row',
+    order: 2,
+    focusKeys: ['KeyY', 'KeyU', 'KeyI', 'KeyO', 'KeyP'],
+    steps: [
+      { chars: 'y u i o p' },
+      { chars: 'your pool pity' },
+      { chars: 'oyup yupi' },
+      { chars: 'uphill poppy' },
+    ],
+  },
+  {
+    id: 'en-top-3',
+    layoutId: 'en',
+    title: 'Top Row – All Keys',
+    description: 'Practice the whole top row!',
+    category: 'top-row',
+    order: 3,
+    focusKeys: ['KeyQ', 'KeyW', 'KeyE', 'KeyR', 'KeyT', 'KeyY', 'KeyU', 'KeyI', 'KeyO', 'KeyP'],
+    steps: [
+      { chars: 'pretty quiet worry' },
+      { chars: 'poetry write type' },
+      { chars: 'your quiet power' },
+    ],
+  },
+
+  // ── Bottom Row ──────────────────────────────────────────────────────────
+  {
+    id: 'en-bottom-1',
+    layoutId: 'en',
+    title: 'Bottom Row – Left (Z X C V B)',
+    description: 'Reach down from the home row!',
+    category: 'bottom-row',
+    order: 1,
+    focusKeys: ['KeyZ', 'KeyX', 'KeyC', 'KeyV', 'KeyB'],
+    steps: [
+      { chars: 'z x c v b' },
+      { chars: 'cab van box' },
+      { chars: 'blaze crave' },
+      { chars: 'back cave verb' },
+    ],
+  },
+  {
+    id: 'en-bottom-2',
+    layoutId: 'en',
+    title: 'Bottom Row – Right (N M)',
+    description: 'Right hand on the bottom row!',
+    category: 'bottom-row',
+    order: 2,
+    focusKeys: ['KeyN', 'KeyM', 'Comma', 'Period'],
+    steps: [
+      { chars: 'n m n m' },
+      { chars: 'mom nun man' },
+      { chars: 'name moon numb' },
+    ],
+  },
+
+  // ── Numbers ─────────────────────────────────────────────────────────────
+  {
+    id: 'en-numbers-1',
+    layoutId: 'en',
+    title: 'Number Row – 1 to 5',
+    description: 'Reach up high for numbers!',
+    category: 'numbers',
+    order: 1,
+    focusKeys: ['Digit1', 'Digit2', 'Digit3', 'Digit4', 'Digit5'],
+    steps: [
+      { chars: '1 2 3 4 5' },
+      { chars: '123 321 12345' },
+      { chars: '1 cat 2 dogs 3 fish' },
+    ],
+  },
+  {
+    id: 'en-numbers-2',
+    layoutId: 'en',
+    title: 'Number Row – 6 to 0',
+    description: 'Right side number keys!',
+    category: 'numbers',
+    order: 2,
+    focusKeys: ['Digit6', 'Digit7', 'Digit8', 'Digit9', 'Digit0'],
+    steps: [
+      { chars: '6 7 8 9 0' },
+      { chars: '678 890 7890' },
+      { chars: '10 cats 7 dogs' },
+    ],
+  },
+
+  // ── Words ────────────────────────────────────────────────────────────────
+  {
+    id: 'en-words-1',
+    layoutId: 'en',
+    title: 'Simple Words',
+    description: 'Type some easy words!',
+    category: 'words',
+    order: 1,
+    focusKeys: [],
+    steps: [
+      { chars: 'cat dog sun fun' },
+      { chars: 'big red hot sad' },
+      { chars: 'run sit ask mix' },
+    ],
+  },
+  {
+    id: 'en-words-2',
+    layoutId: 'en',
+    title: 'Fun Animal Words',
+    description: 'Type names of animals!',
+    category: 'words',
+    order: 2,
+    focusKeys: [],
+    steps: [
+      { chars: 'cat dog pig hen' },
+      { chars: 'lion bear wolf crab' },
+      { chars: 'duck fish frog snail' },
+    ],
+  },
+
+  // ── Sentences ────────────────────────────────────────────────────────────
+  {
+    id: 'en-sentences-1',
+    layoutId: 'en',
+    title: 'First Sentences',
+    description: 'Type your first full sentences!',
+    category: 'sentences',
+    order: 1,
+    focusKeys: [],
+    steps: [
+      { chars: 'The cat sat on a mat.' },
+      { chars: 'I can type fast.' },
+      { chars: 'Dogs love to run and play.' },
+    ],
+  },
+  {
+    id: 'en-sentences-2',
+    layoutId: 'en',
+    title: 'Fun Sentences',
+    description: 'More fun sentences to type!',
+    category: 'sentences',
+    order: 2,
+    focusKeys: [],
+    steps: [
+      { chars: 'The quick fox jumps over the lazy dog.' },
+      { chars: 'I like to eat cake and ice cream.' },
+      { chars: 'My pet fish swims in a big bowl.' },
+    ],
+  },
+];

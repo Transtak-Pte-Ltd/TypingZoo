@@ -1,0 +1,12 @@
+services:
+  typing-zoo:
+    image: typing-zoo:latest          # or your registry image, e.g. ghcr.io/your-org/typing-zoo:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: typing-zoo
+    restart: unless-stopped
+    ports:
+      - "5173:80"                      # app accessible at http://your-server:5173
+    labels:
+      - "com.centurylinklabs.watchtower.enable=true"   # optional: auto-update via Watchtower
